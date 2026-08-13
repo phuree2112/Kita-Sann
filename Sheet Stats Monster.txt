@@ -1,0 +1,18 @@
+[Input Monster Name] <-- Big Front
+Tier [Input n] [Input Role/Type]
+Motives & Tactics: [Input text]
+
+Difficulty: [Input Number] | Thresholds: [Input Number] / [Input Number] | HP: [Input Current HP] / MAX [Input Max HP] | Stress: [Input Current Stress] / MAX [Input Max Stress]
+
+ATK: [Input Modifier] | [Input Weapon/Attack Name]: [Input Range/Type] | DMG: [Input Dice] [Input Damage Type]
+
+Experience: [Input Text]
+
+Conditions: [Input Text]
+
+FEATURES
+[Input Feature Name] - [Input Action Type]: [Input Feature Description]
+
+(Can add the following Feature line if you need additional capabilities.)
+
+[Insert Image / Illustration] <-- png, gif
