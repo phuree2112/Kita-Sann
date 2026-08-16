@@ -66,7 +66,7 @@ export function renderCard(containerId, monsterState) {
     <div class="stat-row">
       <span>ATK: <span class="badge badge-custom">${state.attack.modifier}</span></span> | 
       <span>${state.attack.name}: ${state.attack.range}</span> | 
-      <span>DMG: <span class="badge badge-damage-custom">${state.attack.damageDice} ${state.attack.damageType}</span></span>
+      <span>DMG: <span class="badge badge-damage">${state.attack.damageDice} ${state.attack.damageType}</span></span>
     </div>
     
     <p style="font-size: 13px; font-weight: bold; border-bottom: 1px dotted #ccc; padding-bottom: 5px;">Experience: <span style="font-weight: normal;">${state.experience}</span></p>

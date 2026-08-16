@@ -26,6 +26,16 @@ export function renderForm(containerId, state, updateStateCallback) {
       <textarea id="inputMotives" rows="2">${state.motives}</textarea>
     </div>
     
+    <div class="form-group">
+      <label>${t('Flavor Text')}</label>
+      <textarea id="inputFlavor" rows="2">${state.flavor || ''}</textarea>
+    </div>
+    
+    <div class="form-group">
+      <label>${t('Image URL')}</label>
+      <input type="text" id="inputImageUrl" value="${state.artwork && state.artwork.src ? state.artwork.src : ''}" placeholder="https://example.com/image.png" />
+    </div>
+    
     <div style="display:flex; gap:10px;">
       <div class="form-group" style="flex:1;">
         <label>${t('Difficulty')}</label>
@@ -117,6 +127,11 @@ export function renderForm(containerId, state, updateStateCallback) {
       tier: document.getElementById('inputTier').value,
       role: document.getElementById('inputRole').value,
       motives: document.getElementById('inputMotives').value,
+      flavor: document.getElementById('inputFlavor').value,
+      artwork: {
+        ...(state.artwork || {}),
+        src: document.getElementById('inputImageUrl').value
+      },
       difficulty: parseInt(document.getElementById('inputDifficulty').value) || 0,
       thresholds: document.getElementById('inputThresholds').value,
       hp: {
@@ -140,7 +155,7 @@ export function renderForm(containerId, state, updateStateCallback) {
     updateStateCallback(newState);
   };
 
-  ['inputName', 'inputTier', 'inputRole', 'inputMotives', 'inputDifficulty', 'inputThresholds',
+  ['inputName', 'inputTier', 'inputRole', 'inputMotives', 'inputFlavor', 'inputImageUrl', 'inputDifficulty', 'inputThresholds',
    'inputHpCurrent', 'inputHpMax', 'inputStressCurrent', 'inputStressMax',
    'inputAtkMod', 'inputAtkName', 'inputAtkRange', 'inputAtkDice', 'inputAtkType',
    'inputExp', 'inputCond'].forEach(id => {
